@@ -1,0 +1,12 @@
+{
+  "year": 2026,
+  "source": "International Meteor Organization - 2026 Meteor Shower Calendar",
+  "sourceUrl": "https://imo.net/files/meteor-shower/cal2026.pdf",
+  "updated": "2026-08-19",
+  "showers": [
+    {"nameJa":"ペルセウス座流星群","code":"007 PER","active":"7月17日〜8月24日","peak":"8月13日 02:00〜04:00 UT","zhr":"100","moon":"8月12日が新月で、極大付近は好条件","status":"終了間近"},
+    {"nameJa":"オリオン座流星群","code":"008 ORI","active":"10月2日〜11月7日","peak":"10月21日","zhr":"20以上","moon":"極大付近は月明かりの影響が小さい見込み","status":"今後"},
+    {"nameJa":"しし座流星群","code":"013 LEO","active":"11月6日〜11月30日","peak":"11月17日 23:45 UT","zhr":"約15","moon":"極大付近は月明かりの影響が小さい見込み","status":"今後"},
+    {"nameJa":"ふたご座流星群","code":"004 GEM","active":"12月上旬〜中旬","peak":"12月13日 21:00 UT〜14日 18:00 UT","zhr":"100以上の時間帯あり","moon":"2026年は極大付近が月明かりの少ない好条件","status":"今後"}
+  ]
+}
